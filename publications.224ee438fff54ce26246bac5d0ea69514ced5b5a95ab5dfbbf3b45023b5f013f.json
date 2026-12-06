@@ -13,8 +13,8 @@
   "name": "Konstantin Glazyrin"
  },
  "orcid": "0000-0002-5296-9265",
- "count": 247,
- "with_doi": 244,
+ "count": 246,
+ "with_doi": 243,
  "items": [
   {
    "title": "Pressure dependence of H2O solubility in dense Al-free silica as a major water carrier into the deep lower mantle",
@@ -613,22 +613,6 @@
    "cr_type": "journal-article",
    "cr_container": "Applied Physics Letters",
    "cr_page": "141901"
-  },
-  {
-   "title": "Corrigendum to “Resolving the pressure induced ‘self-insertion’in skutterudite CoSb3”[J. Alloy. Compd. 1017 (2025) 179020]",
-   "authors": "B Wang, A Pakhomova, S Khandarkhaeva, M Pillaca, P Gille, Z Ren, ...",
-   "venue": "Journal of Alloys and Compounds 1021, 179645",
-   "year": 2025,
-   "cited_by": 0,
-   "cites_url": "",
-   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LyAmhpMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=LyAmhpMAAAAJ:4xDN1ZYqzskC",
-   "doi": "10.1016/j.jallcom.2025.179645",
-   "authors_full": "B Wang, A Pakhomova, S Khandarkhaeva, M Pillaca, P Gille, Z Ren, D Lapkin, D Assalauova, P Alexeev, I Sergeev, S Kulkarni, TC Weng, M Sprung, HP Liermann, IA Vartanyants, K Glazyrin",
-   "venue_full": "Journal of Alloys and Compounds 1021 179645",
-   "role": "last",
-   "cr_type": "journal-article",
-   "cr_container": "Journal of Alloys and Compounds",
-   "cr_page": "179645"
   },
   {
    "title": "Effect of chemistry on the compressibility and high-pressure structural evolution of the CaFe2O4-type aluminous silicate phase",
@@ -3739,6 +3723,22 @@
   }
  ],
  "excluded": [
+  {
+   "title": "Corrigendum to “Resolving the pressure induced ‘self-insertion’in skutterudite CoSb3”[J. Alloy. Compd. 1017 (2025) 179020]",
+   "authors": "B Wang, A Pakhomova, S Khandarkhaeva, M Pillaca, P Gille, Z Ren, ...",
+   "venue": "Journal of Alloys and Compounds 1021, 179645",
+   "year": 2025,
+   "cited_by": 0,
+   "cites_url": "",
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=LyAmhpMAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=LyAmhpMAAAAJ:4xDN1ZYqzskC",
+   "doi": "10.1016/j.jallcom.2025.179645",
+   "authors_full": "B Wang, A Pakhomova, S Khandarkhaeva, M Pillaca, P Gille, Z Ren, D Lapkin, D Assalauova, P Alexeev, I Sergeev, S Kulkarni, TC Weng, M Sprung, HP Liermann, IA Vartanyants, K Glazyrin",
+   "venue_full": "Journal of Alloys and Compounds 1021 179645",
+   "cr_type": "journal-article",
+   "cr_container": "Journal of Alloys and Compounds",
+   "cr_page": "179645",
+   "excluded_because": "title is not a publication (^(corrigendum|erratum|correction to|publisher.s note)\\b)"
+  },
   {
    "title": "High-Entropy Hydride Prepared by Direct Conversion of Cantor Alloy under High-pressure High-temperature",
    "authors": "M Bykov, K Glazyrin, P Lennert Jurzick, K Yusenko",
