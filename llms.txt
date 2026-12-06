@@ -3,7 +3,7 @@
 > Konstantin Glazyrin (DESY): X-ray diffraction and imaging at ambient and extreme conditions; notes, software (dafi-chan, X-ray viewer) and publications.
 
 I work on X-ray diffraction and X-ray imaging at ambient and extreme conditions, in materials, solid-state and planetary sciences.
-I write software to process many kinds of data; recent projects include dafi-chan, which sorts the reflections of multigrain samples by domain, and X-ray viewer, which prepares diffraction images for publication.
+My work typically involves collecting and processing diverse types of data; recent software projects include dafi-chan, which sorts the reflections of multigrain samples by domain, and X-ray viewer, which prepares diffraction images for publication.
 
 ## Pages
 
