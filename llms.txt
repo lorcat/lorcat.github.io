@@ -1,0 +1,30 @@
+# Konstantin Glazyrin
+
+> Konstantin Glazyrin (DESY): X-ray diffraction and imaging at ambient and extreme conditions; notes, software (dafi-chan, X-ray viewer) and publications.
+
+I work on X-ray diffraction and X-ray imaging at ambient and extreme conditions, in materials, solid-state and planetary sciences.
+I write software to process many kinds of data; recent projects include dafi-chan, which sorts the reflections of multigrain samples by domain, and X-ray viewer, which prepares diffraction images for publication.
+
+## Pages
+
+- [Blog & Notes](https://lorcat.github.io/blog/): notes on data analysis, software releases and experiments
+- [Programming projects](https://lorcat.github.io/projects/): software by Konstantin Glazyrin
+- [Publication record](https://lorcat.github.io/publications/): all publications with DOIs, citation counts
+- [About](https://lorcat.github.io/about/): career, citations and contact
+
+## Posts
+
+- [X-ray viewer: diffraction frames ready for a figure](https://lorcat.github.io/blog/x-ray-viewer/): A small desktop program that shows single-crystal X-ray data the way it should look in a publication, with CrysAlisPro peak tables as layers and reciprocal-space slices with a fitted hkl grid.
+- [dafi-chan: finding domains from a peak table](https://lorcat.github.io/blog/dafi-chan-from-python/): What dafi-chan does with the peak table of a multigrain sample, how to run it, what its report looks like, and how fast it is next to DAFi 2.2.2 on the CPU and on the GPU.
+
+## Projects
+
+- [dafi-chan](https://gitlab.desy.de/konstantin.glazyrin/dafi-complex): Domain finding in reciprocal space for single-crystal X-ray diffraction data of multigrain and multiphase samples. Sorts a peak table into one group per crystallite, without prior knowledge of cells or phases. An independent implementation, with extensions, of the DAFi algorithm; tested on the DESY Maxwell HPC cluster.
+- [X-ray viewer](https://gitlab.desy.de/konstantin.glazyrin/x-ray-viewer): Shows single-crystal X-ray diffraction frames the way they should look in a publication: CrysAlisPro (Esperanto, IMG), TIF and HDF5 (Dectris Eiger, X-Spectrum Lambda) images, CrysAlisPro peak tables as styled layers, and reciprocal-space slices with a fitted hkl grid. A small desktop application built with Rust and Tauri.
+
+## Profiles
+
+- [Google Scholar](https://scholar.google.com/citations?user=LyAmhpMAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0002-5296-9265)
+- [LinkedIn](https://www.linkedin.com/in/konstantin-glazyrin-884ba924)
+- [Gitlab at DESY](https://gitlab.desy.de/konstantin.glazyrin)
